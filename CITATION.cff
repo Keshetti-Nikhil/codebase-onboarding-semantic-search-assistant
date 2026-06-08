@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: codebase-onboarding-semantic-search-assistant
+message: "Code-search benchmark comparing TF-IDF, dense, hybrid, and symbol-boosted hybrid retrieval over a 1.1M-chunk synthetic monorepo."
+authors:
+  - family-names: "Keshetti"
+    given-names: "Nikhil"
+date-released: "2024-06-18"
+version: "0.5.0"
+license: "MIT"
+url: "https://github.com/Keshetti-Nikhil/codebase-onboarding-semantic-search-assistant"

@@ -1,0 +1,39 @@
+{
+  "name": "codebase-onboarding-semantic-search-assistant",
+  "version": "0.5.0",
+  "description": "Code-search bench comparing TF-IDF, dense, hybrid, and symbol-boosted hybrid retrieval over a 1.1M-chunk synthetic monorepo.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "cosa": "dist/cli/main.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "bench": "tsx src/cli/main.ts bench --out runs/latest",
+    "bench:fast": "tsx src/cli/main.ts bench --out runs/fast --docs 4000 --queries 200",
+    "test": "vitest run",
+    "lint": "eslint src test",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "charts": "tsx src/viz/render.ts",
+    "pdf": "cd docs/_report && pandoc research_report.md -o ../research_report.pdf --pdf-engine=typst --toc --toc-depth=2 --number-sections"
+  },
+  "keywords": [
+    "information-retrieval",
+    "code-search",
+    "bm25",
+    "embeddings",
+    "typescript"
+  ],
+  "author": "Nikhil Keshetti",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.9.2",
+    "@typescript-eslint/eslint-plugin": "^8.60.1",
+    "@typescript-eslint/parser": "^8.60.1",
+    "eslint": "^10.4.1",
+    "sharp": "^0.34.5",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.8"
+  }
+}

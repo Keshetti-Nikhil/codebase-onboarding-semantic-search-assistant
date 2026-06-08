@@ -1,0 +1,9 @@
+
+ RUN  v4.1.8 /Users/nikhilkeshetti/Projects/ai-portfolio/projects/codebase-onboarding-semantic-search-assistant
+
+
+ Test Files  4 passed (4)
+      Tests  12 passed (12)
+   Start at  23:01:39
+   Duration  327ms (transform 106ms, setup 0ms, import 148ms, tests 350ms, environment 0ms)
+
